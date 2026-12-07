@@ -1,0 +1,29 @@
+{
+  "name": "agriequip-hub",
+  "version": "0.3.0",
+  "description": "AgriEquip Hub \u2013 hyper-local Buy/Rent marketplace for farm equipment (Express + MongoDB Atlas, SQLite fallback)",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node scripts/start.js",
+    "start:atlas": "node src/index.js",
+    "start:local": "node server/index.js",
+    "dev": "node --watch scripts/start.js",
+    "check-db": "node scripts/check-atlas.js",
+    "seed": "node src/seed/seed.js",
+    "seed:local": "node server/seed.js",
+    "test": "node --test tests/*.test.js",
+    "photos": "node scripts/fetch-photos.js",
+    "photos:urls": "node scripts/download-photos.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^16.6.1",
+    "express": "^4.22.3",
+    "helmet": "^8.3.0",
+    "mongoose": "^8.24.11"
+  }
+}

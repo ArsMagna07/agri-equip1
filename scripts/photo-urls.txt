@@ -1,0 +1,35 @@
+# Paste an image URL after each file name (right-click an image in Google Images -> Copy image address).
+# Then run:  npm run photos:urls     Lines with no URL are ignored.
+# Use a DIFFERENT image for each line so no two machines look the same.
+
+# ---- One photo per machine (shown first) ----
+# Mahindra Arjun 555 DI (45 HP) + Rotavator
+item-mahindra-arjun-555-di-45-hp-rotavator.jpg 
+# John Deere 5050D + Seed Drill
+item-john-deere-5050d-seed-drill.jpg 
+# Kartar 4000 Multi-Crop Combine Harvester
+item-kartar-4000-multi-crop-combine-harvester.jpg 
+# VST Shakti 24 HP Compact Mini Tractor
+item-vst-shakti-24-hp-compact-mini-tractor.jpg 
+# ASPEE Tractor-Mounted Boom Sprayer
+item-aspee-tractor-mounted-boom-sprayer.jpg 
+# Honda FJ500 Power Tiller / Weeder
+item-honda-fj500-power-tiller-weeder.jpg 
+# Shaktiman 6ft Heavy Rotavator
+item-shaktiman-6ft-heavy-rotavator.jpg 
+# Garuda Agri Spraying Drone (10L)
+item-garuda-agri-spraying-drone-10l.jpg 
+
+# ---- Category fallbacks (used when a machine has no photo of its own) ----
+tractor.jpg 
+harvester.jpg 
+power-tiller.jpg 
+rotavator.jpg 
+sprayer.jpg 
+seed-drill.jpg 
+thresher.jpg 
+drone.jpg 
+irrigation-pump.jpg 
+
+# New machines you add later: file name = item- + title in lowercase, symbols/spaces -> '-'
+# e.g. 'Sonalika DI 750' -> item-sonalika-di-750.jpg
